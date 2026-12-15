@@ -25,7 +25,7 @@ I am continuously developing my technical capabilities through practical laborat
 
 | Category | Skills |
 |---|---|
-| Programming | Python (Beginner), C++ (Beginner) |
+| Programming | Python (intermidiate), C++ (Beginner) |
 | Operating Systems | Kali Linux, Windows 11 |
 | Networking | TCP/IP fundamentals, network analysis |
 | Security Operations | Wazuh, endpoint monitoring |
@@ -37,6 +37,8 @@ I am continuously developing my technical capabilities through practical laborat
 ### Network Security
 - Nmap
 - Wireshark
+- zeek (Currently learning)
+- tcpdump ( Currently learning)
 - Metasploit
 - Burp Suite (Currently learning)
 
@@ -54,7 +56,6 @@ I am continuously developing my technical capabilities through practical laborat
 - OpenCode
 
 ### Currently Expanding My Knowledge
-- Tcpdump
 - Sysmon
 - osquery
 - Splunk
